@@ -55,3 +55,13 @@ Once you have ROOT installed with PYTHIA6 support just make NuWro:
 tar -zxvf nuwro-*.tar.gz
 cd nuwro && make
 ```
+
+# Troubleshooting
+
+* If you have troubles to compile ROOT with gcc5 compiler and getting errors about undefined references to *std::__cxx11* (described [here](https://gcc.gnu.org/onlinedocs/gcc-5.2.0/libstdc++/manual/manual/using_dual_abi.html)), you can add the following flag:
+
+```
+-D_GLIBCXX_USE_CXX11_ABI=0
+```
+
+to *CFLAGS* in proper *[root]/config/Makefile.[system]* file.
