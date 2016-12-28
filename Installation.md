@@ -1,1 +1,57 @@
-[coming soon]
+# Dependencies
+
+* [ROOT](https://root.cern.ch/)
+* [PYTHIA6](https://pythia6.hepforge.org/)
+
+# Building ROOT with PYTHIA6 support
+
+* download [ROOT source code](http://root.cern.ch/drupal/content/downloading-root)
+* make sure you have all [ROOT dependencies](http://root.cern.ch/drupal/content/build-prerequisites) installed
+* download [PYTHIA6 source code](http://neutrino.ift.uni.wroc.pl/files/pythia6.tar.gz)
+* build PYTHIA6 shared object (`libPythia6.so`):
+
+```
+tar -xzvf pythia6.tar.gz
+cd pythia6 && ./makePythia6.linux
+```
+
+*please note that it requires *g77* Fortran compiler (or *g77* linked to *gfortran*)*
+
+* copy *libPythia6.so* to *root/lib* folder:
+
+```
+tar -zxvf root_v*.source.tar.gz
+mkdir root/lib
+cp pythia6/libPythia6.so root/lib
+```
+
+* configure ROOT:
+
+```
+cd root && ./configure --with-pythia6-libdir=lib
+```
+
+* and make it:
+
+```
+make
+```
+
+* set environmental variables: create a script, like `setup_root.sh`
+
+```
+export ROOTSYS=(path to root directory)
+export PATH=$PATH:$ROOTSYS/bin
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$ROOTSYS/lib
+```
+
+and run `source setup_root.sh` every time you start a terminal or add the above lines to either *~/.bashrc* or *~/.bash_profile*
+
+# Building NuWro
+
+Once you have ROOT installed with PYTHIA6 support just make NuWro:
+
+```
+tar -zxvf nuwro-*.tar.gz
+cd nuwro && make
+```
