@@ -15,7 +15,7 @@ tar -xzvf pythia6.tar.gz
 cd pythia6 && ./makePythia6.linux
 ```
 
-*please note that it requires *g77* Fortran compiler (or *g77* linked to *gfortran*)*
+*please note that it requires g77 Fortran compiler (or g77 linked to gfortran)*
 
 * copy *libPythia6.so* to *root/lib* folder:
 
