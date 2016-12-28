@@ -15,7 +15,7 @@ NuWro provides a multiplicity of choices for a description of a target nucleus, 
 The generator has a detector geometry module and can handle realistic neutrino beams. All together
 makes NuWro a complete tool to use in neutrino experiments.
 
-This wiki describes technical aspect of using NuWro rather than physic implemented in the generator. For the latter please see the publication list in [CITATION](https://github.com/NuWro/nuwro/blob/master/CITATION).
+This wiki describes technical aspect of using NuWro rather than physics implemented in the generator. For the latter please see the publication list in [CITATION](https://github.com/NuWro/nuwro/blob/master/CITATION).
 
 Table of contents:
 
