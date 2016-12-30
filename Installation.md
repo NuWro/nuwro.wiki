@@ -1,3 +1,8 @@
+* [Dependencies](#Dependencies)
+* [Building ROOT with PYTHIA6 support](#Building-ROOT-with-PYTHIA6-support)
+* [Building NuWro](#Building-NuWro)
+* [Troubleshooting](#Troubleshooting)
+
 # Dependencies
 
 * [ROOT](https://root.cern.ch/)
