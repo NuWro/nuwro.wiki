@@ -175,3 +175,6 @@ where `targetfile.txt` is the name of the file from `nuwro/data/target` director
 | mec_ratio_pp | [0,1] | 0.6 | The fraction of mixed initial nucleon pairs for charge current interaction. For neutral current the fraction is calculated as 1/(2*mec ratio pp + 1) |
 
 ## Final state interactions
+
+| Parameter name | Possible arguments | Default value | Description |
+|:--------------:|:------------------:|:-------------:|:-----------:|
