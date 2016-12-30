@@ -1,5 +1,6 @@
 1. [General settings](#general-settings)
 1. [Beam settings](#beam-settings)
+1. [Target settings](#target-settings)
 
 # General settings
 
@@ -70,3 +71,5 @@ One can also use predefined beam specifications instead of the above parameters.
 @beam/beamfile.txt
 ```
 where `beamfile.txt` is the name of the file from `nuwro/data/beam` directory.
+
+# Target settings
