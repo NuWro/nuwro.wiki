@@ -62,3 +62,11 @@ beam content += 14 5% 1000 1500 1 5 10 15 5 1
 * 75% of mono-energetic electron neutrinos
 * 20% of electron anti-neutrinos with uniformly distributed energy
 * 5% of muon neutrinos with some energy distribution in range 1-1.5 GeV
+
+## Predefined beams
+
+One can also use predefined beam specifications instead of the above parameters. The list of beams can be found in `nuwro/data/beam` directory. To use one of those beams, one must use the following line:
+```
+@beam/beamfile.txt
+```
+where `beamfile.txt` is the name of the file from `nuwro/data/beam` directory.
