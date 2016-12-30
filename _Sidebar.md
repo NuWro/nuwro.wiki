@@ -2,5 +2,5 @@
 
 * [[Home]]
 * [[Installation]]
-* [[Running-NuWro]]
+* [[Running NuWro]]
 * [[Parameters]]
