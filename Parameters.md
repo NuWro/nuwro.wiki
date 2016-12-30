@@ -6,3 +6,10 @@
 |:--------------:|:------------------:|:-------------:|:-----------:|
 | number_of_events | positive integer | 1e5 | The number of equally weighted events to be saved in the output ROOT file |
 | number_of_test_events | positive integer | 1e6 | The number of events used to calculate cross sections (not saved by default) |
+| user_events | 0, 1 | 0 | Used to turn on the fitting procedure:<br>0 - Run NuWro<br>1 - Fit axial mass to MiniBooNE data for CCQE |
+| user_params <br> *(for user_events 1)* | x y z | - | Parameters for the axial mass extraction procedure:<br>x - the minimum axial mass value<br>y - the maximum axial mass value<br>z - the axial mass step |
+| random_seed | positive integer | 0 | Controls the random seed persistence:<br>0 - use time(NULL) as a seed for the random number generator<br>1 - read state from “random seed” file or use seed=time(NULL), if the file was not found<br>n - use n as the seed for the random number generator |
+| mixed_order | 0, 1 | 0 | If 1, events are saved to the output file in random order |
+| save_test_events | 0-2 | 0 | Turn on to use test events in the analysis:<br>0 - test events are not saved<br>1 - test events are finalized and stored in weight.eventsout.root file, the average weight is equal to the total cross section<br>2 - test events of nonzero weights are finalized and stored in weight.eventsout.root file, the weights are respectively scaled, so the average weight is equal to the total cross section |
+
+# Beam settings
