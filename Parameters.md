@@ -82,8 +82,7 @@ some nuclei<br>2 - a detector geometry loaded from a ROOT file |
 | nucleus_n<br>*(for target_type 0)* | positive integer | 6 | The number of neutrons in a target nucleus |
 | nucleus_E_b<br>*(for target_type 0)* | positive integer | 34 | The binding potential (sum of binding and Fermi energies) |
 | nucleus_kf<br>*(for target_type 0)* | positive integer | 220 | The Fermi momentum |
-| nucleus_target | 0-5 | 2 | Nucleus models used in a primary interaction:<br>0 - free nucleon<br>1 - Fermi gas;
-2 - local Fermi gas<br> 3 - Bodek-Ritchie model<br>4 - spectral function<br>5 - deuterium |
+| nucleus_target | 0-5 | 2 | Nucleus models used in a primary interaction:<br>0 - free nucleon<br>1 - Fermi gas<br>2 - local Fermi gas<br> 3 - Bodek-Ritchie model<br>4 - spectral function<br>5 - deuterium |
 | nucleus_model | 0, 1 | 1 | Nucleus density profiles for FSI:<br>0 - constant density<br>1 - realistic density profile |
 | target_content*(for target_type 1)* | *explained below* | - | The composed target definition |
 | geo_file<br>*(for target_type 2)* | *filename* | *target/ND280v9r7p5.root* | The path to the file with the detector geometry |
