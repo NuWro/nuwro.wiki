@@ -91,4 +91,27 @@ some nuclei<br>2 - a detector geometry loaded from a ROOT file |
 | geo_d<br>*(for target_type 2)* | x y z | 2000 5000 2000 | The half dimension of the box |
 | geo_volumne<br>*(for target_type 2)* | *master volume name* | - | The name of the *master volume* in the detector file |
 
-## Defining composed target 
+## Defining composed target
+
+```
+target_content = a1 b1 c1x d1 e1 f1
+target_content += a2 b2 c2x d2 e2 f2
+...
+```
+*ai* - the number of protons, *bi* - the number of neutrons, *ci* the number of *i*-th kind of nucleus in the target, *di* (optional) - binding energy, *ei* (optional) - Fermi momentum, *fi* (optional) - nucleus model (like in nucleus_target)
+
+### Example (C2H6O)
+
+```
+target content = 6 6 2x
+target content += 1 0 6x
+target content += 8 8 1x
+```
+
+## Predefined targets
+
+One can also use predefined target specifications instead of the above parameters. The list of targets can be found in `nuwro/data/target` directory. To use one of those beams, one must use the following line:
+```
+@target/targetfile.txt
+```
+where `targetfile.txt` is the name of the file from `nuwro/data/target` directory.
