@@ -20,3 +20,11 @@
 | beam_direction | x y z | 0 0 1 | The direction of the neutrino momentum in xyz coordinates |
 | beam_type | 0-4 | 0 | Types of beams:<br> 0 - a single neutrino flavor beam<br>1 - a mixed flavor beam<br>2 - a beam loaded from a ROOT file<br>3 - a beam loaded from the histogram (histout.txt)<br>4 - create histout.txt file based on a ROOT file (than use beam type 3 to run NuWro) |
 | beam_particle<br>*(for beam_type 0)* | +/- 12, 14, 16 | 14 | PDG number of the incident neutrino |
+| beam_energy<br>*(for beam_type 0)* | *explained below* | 1000 | The energy profile |
+| beam_content<br>*(for beam_type 1)* | *explained below* | - | The mixed beam definition |
+| beam_folder<br>*(for beam_type 2, 4)* | *path* | ../flux | The path to the directory with ROOT files |
+| beam_file_first<br>*(for beam_type 2, 4)* | positive integer | 1 | The number of the first file in the folder to be read |
+| beam_file_limit<br>*(for beam_type 2, 4)* | positive integer | 0 | The number of files to be loaded (0 - read files to the last one in the directory) |
+| beam_offset | x y z | 0 0 0 | The offset of the position of the interaction in xyz coordinates |
+| beam_placement<br>*(in cascade mode only)* | 0-2 | 0 | The starting position of the particle:<br>0 - the propagation starts at the center of the nucleus<br>1 - the propagation starts at a random place inside the
+nucleus<br>2 - the propagation starts just under the surface of the nucleus |
