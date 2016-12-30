@@ -1,7 +1,7 @@
-* [Dependencies](#Dependencies)
-* [Building ROOT with PYTHIA6 support](#Building-ROOT-with-PYTHIA6-support)
-* [Building NuWro](#Building-NuWro)
-* [Troubleshooting](#Troubleshooting)
+1. [Dependencies](#dependencies)
+1. [Building ROOT with PYTHIA6 support](#building-root-with-pythia6-support)
+1. [Building NuWro](#building-nuwro)
+1. [Troubleshooting](#troubleshooting)
 
 # Dependencies
 
