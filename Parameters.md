@@ -1,6 +1,7 @@
 1. [General settings](#general-settings)
 1. [Beam settings](#beam-settings)
 1. [Target settings](#target-settings)
+1. [Interactions settings](#interactions-settings)
 
 # General settings
 
@@ -115,3 +116,9 @@ One can also use predefined target specifications instead of the above parameter
 @target/targetfile.txt
 ```
 where `targetfile.txt` is the name of the file from `nuwro/data/target` directory.
+
+# Interactions settings
+
+| Parameter name | Possible arguments | Default value | Description |
+|:--------------:|:------------------:|:-------------:|:-----------:|
+| dyn_qel_cc | 0, 1 | 1 | Turn on/off charge current quasielastic process |
