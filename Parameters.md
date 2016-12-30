@@ -73,3 +73,23 @@ One can also use predefined beam specifications instead of the above parameters.
 where `beamfile.txt` is the name of the file from `nuwro/data/beam` directory.
 
 # Target settings
+
+| Parameter name | Possible arguments | Default value | Description |
+|:--------------:|:------------------:|:-------------:|:-----------:|
+| target_type | 0-2 | 0 | Types of targets:<br>0 - a single nucleus<br>1 - a target composed from
+some nuclei<br>2 - a detector geometry loaded from a ROOT file |
+| nucleus_p<br>*(for target_type 0)* | positive integer | 6 | The number of protons in a target nucleus |
+| nucleus_n<br>*(for target_type 0)* | positive integer | 6 | The number of neutrons in a target nucleus |
+| nucleus_E_b<br>*(for target_type 0)* | positive integer | 34 | The binding potential (sum of binding and Fermi energies) |
+| nucleus_kf<br>*(for target_type 0)* | positive integer | 220 | The Fermi momentum |
+| nucleus_target | 0-5 | 2 | Nucleus models used in a primary interaction:<br>0 - free nucleon<br>1 - Fermi gas;
+2 - local Fermi gas<br> 3 - Bodek-Ritchie model<br>4 - spectral function<br>5 - deuterium |
+| nucleus_model | 0, 1 | 1 | Nucleus density profiles for FSI:<br>0 - constant density<br>1 - realistic density profile |
+| target_content*(for target_type 1)* | *explained below* | - | The composed target definition |
+| geo_file<br>*(for target_type 2)* | *filename* | *target/ND280v9r7p5.root* | The path to the file with the detector geometry |
+| geo_name<br>*(for target_type 2)* | *geometry name* | *ND280Geometry v9r7p5* | The name of the geometry in the file |
+| geo_o<br>*(for target_type 2)* | x y z | 0 0 0 | The coordinates of the center of the box |
+| geo_d<br>*(for target_type 2)* | x y z | 2000 5000 2000 | The half dimension of the box |
+| geo_volumne<br>*(for target_type 2)* | *master volume name* | - | The name of the *master volume* in the detector file |
+
+## Defining composed target 
