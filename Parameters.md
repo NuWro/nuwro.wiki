@@ -14,3 +14,9 @@
 | save_test_events | 0-2 | 0 | Turn on to use test events in the analysis:<br>0 - test events are not saved<br>1 - test events are finalized and stored in weight.eventsout.root file, the average weight is equal to the total cross section<br>2 - test events of nonzero weights are finalized and stored in weight.eventsout.root file, the weights are respectively scaled, so the average weight is equal to the total cross section |
 
 # Beam settings
+
+| Parameter name | Possible arguments | Default value | Description |
+|:--------------:|:------------------:|:-------------:|:-----------:|
+| beam_direction | x y z | 0 0 1 | The direction of the neutrino momentum in xyz coordinates |
+| beam_type | 0-4 | 0 | Types of beams:<br> 0 - a single neutrino flavor beam<br>1 - a mixed flavor beam<br>2 - a beam loaded from a ROOT file<br>3 - a beam loaded from the histogram (histout.txt)<br>4 - create histout.txt file based on a ROOT file (than use beam type 3 to run NuWro) |
+| beam_particle<br>*(for beam_type 0)* | +/- 12, 14, 16 | 14 | PDG number of the incident neutrino |
