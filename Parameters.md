@@ -124,3 +124,12 @@ where `targetfile.txt` is the name of the file from `nuwro/data/target` director
 | Parameter name | Possible arguments | Default value | Description |
 |:--------------:|:------------------:|:-------------:|:-----------:|
 | dyn_qel_cc | 0, 1 | 1 | Turn on/off charge current quasielastic process |
+| dyn_qel_nc | 0, 1 | 1 | Turn on/off neutral current quasielastic process |
+| dyn_res_cc | 0, 1 | 1 | Turn on/off charge current resonance pion production |
+| dyn_res_nc | 0, 1 | 1 | Turn on/off neutral current resonance pion production |
+| dyn_dis_cc | 0, 1 | 1 | Turn on/off charge current deep inelastic scattering |
+| dyn_dis_nc | 0, 1 | 1 | Turn on/off neutral current deep inelastic scattering |
+| dyn_coh_cc | 0, 1 | 1 | Turn on/off charge current coherent pion production |
+| dyn_coh_nc | 0, 1 | 1 | Turn on/off neutral current coherent pion production |
+| dyn_mec_cc | 0, 1 | 1 | Turn on/off charge current meson exchange current process |
+| dyn_mec_nc | 0, 1 | 1 | Turn on/off neutral current meson exchange current process|
