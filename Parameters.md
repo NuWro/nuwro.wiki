@@ -140,3 +140,14 @@ where `targetfile.txt` is the name of the file from `nuwro/data/target` director
 | Parameter name | Possible arguments | Default value | Description |
 |:--------------:|:------------------:|:-------------:|:-----------:|
 | qel_vector_ff_set | 1-6 | 2 | Electromagnetic form factors parametrization:<br>1 - dipole form<br>2 - BBBA05 (Ref. [1])<br>3 - BBA03 (Ref. [2])<br>4 - JLab (Ref. [3])<br>5 - NN10 with two photon exchange effect (Ref. [4]) |
+| qel_axial_ff_set | 1-4 | 1 | Axial form factors parametrization:<br>1 - dipole form<br>2 - 2-fold parabolic modification<br>3 - 3-fold parabolic modification<br>4 - 4-fold parabolic modification |
+| qel_strange | 0, 1 | 0 | Turn on/off the strange quark contribution to the NC axial form factors |
+| qel_strangeEM | 0, 1 | 0 | Turn on/off the strange quark contribution to the NC vector form factors |
+| delta_s | any number | -0.15 | Strangeness contribution |
+| qel_cc_axial_mass | positive number | 1200 | The axial mass value for charge current form factors |
+| qel_nc_axial_mass | positive number | 1350 | The axial mass value for neutral current form factors |
+| qel_s_axial_mass | positive number | 1200 | The axial mass value used in the dipole strange form factor |
+| qel_rpa | 0-3 | 0 | RPA settings:<br>0 - do not use RPA<br>1 - use RPA without effective mass of nucleon<br>2 - use effective mass of nucleon without RPA (test only)<br> 3 - use RPA with effective mass of nucleon (test only)
+| flux_correction | 0, 1 | 1 | Turn on/off flux correction |
+| sf_method | 0-3 | 0 | Spectral function settings (for CCQE):<br>0 - do not use spectral function<br>1 - use grid spectral function (for 12C, 16O, 40Ar, 40Ca, 56Fe)<br>2 - use factorized spectral function (for 16O, 40Ar, 40Ca) |
+| cc_smoothing | 0, 1 | 1 | If 1, the impossible quasi-elastic reaction (like CC nu scattering off proton) are skipped |
