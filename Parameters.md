@@ -6,7 +6,8 @@ NuWro uses by default the `params.txt` file located in `nuwro` directory. If the
 1. [Interactions settings](#interactions-settings)
   * [Quasi-elastic](#quasi-elastic)
   * [Pion production](#pion-production)
-  * [Two-body current](#two-body-current) 
+  * [Two-body current](#two-body-current)
+  * [Final state interactions](#final-state-interactions)
 
 # General settings
 
@@ -170,5 +171,7 @@ where `targetfile.txt` is the name of the file from `nuwro/data/target` director
 
 | Parameter name | Possible arguments | Default value | Description |
 |:--------------:|:------------------:|:-------------:|:-----------:|
-| mec_kind | 1-4 | 1 | Two-body current models:<br>1 - Transverse Enhancement model (Ref. [8])<br>2 - based on Marteau model (Ref. [9])<br>3 - Nieves et al. model (Ref. [10]) |
+| mec_kind | 1-4 | 1 | Two-body current models:<br>1 - Transverse Enhancement model (Ref. [8])<br>2 - based on Marteau model (Ref. [9, 11])<br>3 - Nieves et al. model (Ref. [10]) |
 | mec_ratio_pp | [0,1] | 0.6 | The fraction of mixed initial nucleon pairs for charge current interaction. For neutral current the fraction is calculated as 1/(2*mec ratio pp + 1) |
+
+## Final state interactions
