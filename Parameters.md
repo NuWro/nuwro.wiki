@@ -5,6 +5,7 @@ NuWro uses by default the `params.txt` file located in `nuwro` directory. If the
 1. [Target settings](#target-settings)
 1. [Interactions settings](#interactions-settings)
   * [Quasi-elastic](#quasi-elastic)
+  * [Resonance pion production](#resonance-pion-production)
 
 # General settings
 
@@ -151,3 +152,9 @@ where `targetfile.txt` is the name of the file from `nuwro/data/target` director
 | flux_correction | 0, 1 | 1 | Turn on/off flux correction |
 | sf_method | 0-3 | 0 | Spectral function settings (for CCQE):<br>0 - do not use spectral function<br>1 - use grid spectral function (for 12C, 16O, 40Ar, 40Ca, 56Fe)<br>2 - use factorized spectral function (for 16O, 40Ar, 40Ca) |
 | cc_smoothing | 0, 1 | 1 | If 1, the impossible quasi-elastic reaction (like CC nu scattering off proton) are skipped |
+
+## Resonance pion production
+
+| Parameter name | Possible arguments | Default value | Description |
+|:--------------:|:------------------:|:-------------:|:-----------:|
+| delta_FF_set | 1-7 | 1 | Delta production form factors:<br>1 - dipole form<br>2 - Paschos and Lalakulich, 2.12 MA = 1.05GeV BNL fit (Ref. [5])<br>3 - Paschos and Lalakulich, 2.12 MA = 0.84GeV ANL fit (Ref. [5])<br>4 - Paschos and Lalakulich, page 4, bottom right (Ref. [5])<br>5 - Paschos and Lalakulich, page 5, top left (Ref. [5])<br>6 - Eq. 13 from Ref. [6]<br>7 - based on chiral quark model from Ref. [7] |
