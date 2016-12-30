@@ -27,3 +27,38 @@
 | beam_file_limit<br>*(for beam_type 2, 4)* | positive integer | 0 | The number of files to be loaded (0 - read files to the last one in the directory) |
 | beam_offset | x y z | 0 0 0 | The offset of the position of the interaction in xyz coordinates |
 | beam_placement<br>*(in cascade mode only)* | 0-2 | 0 | The starting position of the particle:<br>0 - the propagation starts at the center of the nucleus<br>1 - the propagation starts at a random place inside the nucleus<br>2 - the propagation starts just under the surface of the nucleus |
+
+## Defining energy profile for single neutrino beam:
+
+* `beam_energy = E` - set a mono-energetic beam
+* `beam_energy = E0 E1` - set an uniform beam with energy range from `E0` to `E1`
+* `beam_energy = E0 E1 a0 a1 ... an` - set a beam with energy range from `E0` to `E1`, where `ai / sum(ai)` gives a probability the energy will be drawn from `(i ∗ ε, (i + 1) ∗ ε)` interval, where `ε = (E1 − E0)/n`
+
+### Example
+```
+beam energy = 1000 2000 1 2 3 4
+```
+* 10% - energy from 1000 1250 MeV
+* 20% - energy from 1250 1500 MeV
+* 30% - energy from 1500 1750 MeV
+* 40% - energy from 1750 2000 MeV
+
+## Defining energy profile for mixed neutrino beam:
+
+```
+beam content = n1 x1% BE1
+beam content += n2 x2% BE2
+...
+```
+*ni* is a PDG number of the incident neutrino, *xi* is a percent of this kind of neutrino in the beam, *BEi* is the definition of the energy profile (like in beam_energy).
+
+### Example
+
+```
+beam content = 12 75% 1000
+beam content += -12 20% 1000 2000
+beam content += 14 5% 1000 1500 1 5 10 15 5 1
+```
+* 75% of mono-energetic electron neutrinos
+* 20% of electron anti-neutrinos with uniformly distributed energy
+* 5% of muon neutrinos with some energy distribution in range 1-1.5 GeV
