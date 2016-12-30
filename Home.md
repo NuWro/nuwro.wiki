@@ -20,5 +20,5 @@ This wiki describes technical aspect of using NuWro rather than physics implemen
 Table of contents:
 
 1. [[Installation]]
-1. [Running NuWro](Running-NuWro)
-1. [Parameters](Parameters)
+1. [[Running NuWro]]
+1. [[Parameters]]
