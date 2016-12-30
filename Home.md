@@ -21,3 +21,4 @@ Table of contents:
 
 1. [Installation](Installation)
 1. [Running NuWro](Running-NuWro)
+1. [Parameters](Parameters)
