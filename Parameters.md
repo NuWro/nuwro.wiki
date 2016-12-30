@@ -4,7 +4,7 @@ NuWro uses by default the `params.txt` file located in `nuwro` directory. If the
 1. [Beam settings](#beam-settings)
 1. [Target settings](#target-settings)
 1. [Interactions settings](#interactions-settings)
-* [Quasi-elastic](#quasi-elastic)
+  * [Quasi-elastic](#quasi-elastic)
 
 # General settings
 
@@ -136,3 +136,9 @@ where `targetfile.txt` is the name of the file from `nuwro/data/target` director
 | dyn_mec_nc | 0, 1 | 1 | Turn on/off neutral current meson exchange current process|
 
 ## Quasi-elastic
+
+| Parameter name | Possible arguments | Default value | Description |
+|:--------------:|:------------------:|:-------------:|:-----------:|
+| qel_vector_ff_set | 1-6 | 2 | Electromagnetic form factors parametrization:<br>1 - dipole form<br>2 - BBBA05 (Ref. [1][1])<br>3 - BBA03 (Ref. [2])<br>4 - JLab (Ref. [3])<br>5 - NN10 with two photon exchange effect (Ref. [4]) |
+
+[1]: R. Bradford et al. “A New parameterization of the nucleon elastic form-factors”. Nucl.Phys.Proc.Suppl. 159 (2006), pp. 127–132)
