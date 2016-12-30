@@ -1,3 +1,5 @@
+NuWro uses by default the `params.txt` file located in nuwro` directory. If the file does not exist, the one from `nuwro/data` folder is loaded. If both files are missing or some of the parameters are not set in the file, default values are used. 
+
 1. [General settings](#general-settings)
 1. [Beam settings](#beam-settings)
 1. [Target settings](#target-settings)
