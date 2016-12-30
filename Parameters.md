@@ -26,5 +26,4 @@
 | beam_file_first<br>*(for beam_type 2, 4)* | positive integer | 1 | The number of the first file in the folder to be read |
 | beam_file_limit<br>*(for beam_type 2, 4)* | positive integer | 0 | The number of files to be loaded (0 - read files to the last one in the directory) |
 | beam_offset | x y z | 0 0 0 | The offset of the position of the interaction in xyz coordinates |
-| beam_placement<br>*(in cascade mode only)* | 0-2 | 0 | The starting position of the particle:<br>0 - the propagation starts at the center of the nucleus<br>1 - the propagation starts at a random place inside the
-nucleus<br>2 - the propagation starts just under the surface of the nucleus |
+| beam_placement<br>*(in cascade mode only)* | 0-2 | 0 | The starting position of the particle:<br>0 - the propagation starts at the center of the nucleus<br>1 - the propagation starts at a random place inside the nucleus<br>2 - the propagation starts just under the surface of the nucleus |
