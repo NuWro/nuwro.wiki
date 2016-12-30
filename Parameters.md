@@ -4,6 +4,7 @@ NuWro uses by default the `params.txt` file located in `nuwro` directory. If the
 1. [Beam settings](#beam-settings)
 1. [Target settings](#target-settings)
 1. [Interactions settings](#interactions-settings)
+* [Quasi-elastic](#quasi-elastic)
 
 # General settings
 
@@ -133,3 +134,5 @@ where `targetfile.txt` is the name of the file from `nuwro/data/target` director
 | dyn_coh_nc | 0, 1 | 1 | Turn on/off neutral current coherent pion production |
 | dyn_mec_cc | 0, 1 | 1 | Turn on/off charge current meson exchange current process |
 | dyn_mec_nc | 0, 1 | 1 | Turn on/off neutral current meson exchange current process|
+
+## Quasi-elastic
