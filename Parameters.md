@@ -1,4 +1,5 @@
 1. [General settings](#general-settings)
+1. [Beam settings](#beam-settings)
 
 # General settings
 
