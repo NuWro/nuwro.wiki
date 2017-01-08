@@ -8,6 +8,7 @@ NuWro uses by default the `params.txt` file located in `nuwro` directory. If the
   * [Pion production](#pion-production)
   * [Two-body current](#two-body-current)
   * [Final state interactions](#final-state-interactions)
+1. [References](#references)
 
 # General settings
 
@@ -203,3 +204,62 @@ where `targetfile.txt` is the name of the file from `nuwro/data/target` director
 * *fz* (default): *cohl* for quasi-elastic scattering, *delta* for resonance pion production, *ranft* for deep
 inelastic scattering and *nofz* for meson exchange current
 * *trans*: only for nuclear transparency analysis
+
+# References
+
+[1] R. Bradford et al. “A New parameterization of the nucleon elastic form-factors”. Nucl.Phys.Proc.Suppl.
+159 (2006), pp. 127–132.
+
+[2] Howard Scott Budd, A. Bodek, and J. Arrington. “Modeling quasielastic form-factors for
+electron and neutrino scattering” . arXiv: hep-ex/0308005 [hep-ex] (2003).
+
+[3] E.J. Brash et al. “New empirical fits to the proton electromagnetic form-factors”. Phys.Rev.
+C65 (2002), p. 051001.
+
+[4] Krzysztof M. Graczyk, Piotr Plonski, and Robert Sulej. “Neural Network Parameterizations
+of Electromagnetic Nucleon Form Factors”. JHEP. 1009 (2010), p. 053.
+
+[5] Olga Lalakulich and Emmanuel A. Paschos. “Resonance production by neutrinos. I. J = 3/2
+resonances”. Phys.Rev. D71 (2005), p. 074003.
+
+[6] L. Alvarez-Ruso, S. K. Singh, and M. J. Vicente Vacas. “Charged current weak electroproduction
+of the ∆ resonance”. Phys. Rev. C. 57 (5 1998), pp. 2693–2699.
+
+[7] D. Barquilla-Cano, A.J. Buchmann, and E. Hernandez. “Axial N-¿Delta(1232) and N-¿N*(1440)
+transition form factors”. Phys.Rev. C75 (2007), p. 065203.
+
+[8] A. Bodek, H.S. Budd, and M.E. Christy. “Neutrino Quasielastic Scattering on Nuclear Targets:
+Parametrizing Transverse Enhancement (Meson Exchange Currents)”. Eur.Phys.J. C71
+(2011), p. 1726.
+
+[9] Jan T. Sobczyk. “Modeling nuclear effects in neutrino interactions in 1-GeV region” . arXiv:
+nucl-th/0307047 [nucl-th] (2003).
+
+[10] J. Nieves, I. Ruiz Simo, and M. J. Vicente Vacas. “Inclusive charged-current neutrino-nucleus
+reactions”. Phys. Rev. C. 83 (4 2011), p. 045501.
+
+[11] M. Martini et al. “Unified approach for nucleon knock-out and coherent and incoherent pion
+production in neutrino interactions with nuclei”. Phys. Rev. C. 80 (6 2009), p. 065501.
+
+[12] N. Metropolis et al. “Monte Carlo Calculations on Intranuclear Cascades. I. Low-Energy
+Studies”. Phys.Rev. 110 (1958), pp. 185–203.
+
+[13] L.L. Salcedo et al. “Computer simulation of inclusive pion nuclear reactions”. Nucl.Phys.
+A484 (1988), p. 557.
+
+[14] D.S. Baranov et al. “An estimate for the formation length of hadrons in neutrino interactions”
+(1984).
+
+[15] Wim Cosyn. “Exploring the limits of a hadronic picture of nuclei through pion and nucleon
+removal reactions”. PhD thesis. Ghent University, 2009. url: http : / / lib . ugent . be /
+fulltxt/RUG01/001/350/817/RUG01-001350817\_2010\_0001\_AC.pdf.
+
+[16] A. Rubbia G. Battistoni A. Ferrari and P.R. Sala. The FLUKA nuclear cascade model applied
+to neutrino interactions. talk given at NuInt02. 2002.
+
+[17] J. Ranft. “Hadron production in hadron-nucleus and nucleus-nucleus collisions in a dual
+parton model modified by a formation zone intranuclear cascade”. Zeitschrift f¨ur Physik C
+Particles and Fields. 43.3 (1989), pp. 439–446.
+
+[18] Tomasz Golan, Cezary Juszczak, and Jan T. Sobczyk. “Final State Interactions Effects in
+Neutrino-Nucleus Interactions”. Phys.Rev. C86 (2012), p. 015505.
