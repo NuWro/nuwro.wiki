@@ -178,3 +178,28 @@ where `targetfile.txt` is the name of the file from `nuwro/data/target` director
 
 | Parameter name | Possible arguments | Default value | Description |
 |:--------------:|:------------------:|:-------------:|:-----------:|
+| kaskada_on | 0, 1 | 1 | Turn on (1) / off (0) final state interactions |
+| kaskada_w | positive number | 7 | The value of the effective potential subtracted from the nucleons energy leaving the nucleus |
+| kaskada_redo | 0, 1 | 0 | If on, given output file (*eventsout.root* by default) is loaded, the primary vertex is copied and only final state interactions are simulated. New output file with *.fsi.root* suffix is created |
+| kaskada_writeall | 0, 1 | 0 | If on, all particles created during final state interactions are saved in *all* vector |
+| step | positive number | 0.2 | Length of max step in the cascade in fm |
+| xsec | 0, 1 | 1 | Cross section models for pion-nucleon interactions:<br> 0 - based on Ref. [12]<br>1 - based on Ref. [13] |
+| pauli_blocking | 0, 1 | 1 | Turn on/off Pauli blocking |
+| formation_length<br>*(for formation_zone const)* | positive number | 1 | Formation length in fm |
+| tau | positive number | 8 | The parameter control the formation length for *ranft* and *rl* models |
+| first_step | 0, 1 | 0 | If off, the formation zone is applied only for the particles created during final state interactions |
+| formation_zone | *explained below* | fz | explained below |
+
+## Formation zone models:
+
+* *nofz*: formation zone is off
+* *skat8*: SKAT parametrization (Ref. [14])
+* *cosyn*: parametrization based on Color Transparency measurements (Ref. [15])
+* *cohl*: coherence length (Ref. [16])
+* *ranft*: parametrization based on hadron-hadron and hadron-nucleus collision (Ref. [17])
+* *rl*: as *ranft* but with fixed transverse momentum equal zero
+* *delta*: for resonance pion production; based on ∆ lifetime (Ref. [18])
+* *const*: constant value (defined by *formation_length*)
+* *fz* (default): *cohl* for quasi-elastic scattering, *delta* for resonance pion production, *ranft* for deep
+inelastic scattering and *nofz* for meson exchange current
+* *trans*: only for nuclear transparency analysis
