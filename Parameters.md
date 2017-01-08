@@ -211,7 +211,7 @@ inelastic scattering and *nofz* for meson exchange current
 159 (2006), pp. 127–132.
 
 [2] Howard Scott Budd, A. Bodek, and J. Arrington. “Modeling quasielastic form-factors for
-electron and neutrino scattering” . arXiv: hep-ex/0308005 [hep-ex] (2003).
+electron and neutrino scattering” . arXiv: hep-ex/0308005 (2003).
 
 [3] E.J. Brash et al. “New empirical fits to the proton electromagnetic form-factors”. Phys.Rev.
 C65 (2002), p. 051001.
@@ -229,11 +229,10 @@ of the ∆ resonance”. Phys. Rev. C. 57 (5 1998), pp. 2693–2699.
 transition form factors”. Phys.Rev. C75 (2007), p. 065203.
 
 [8] A. Bodek, H.S. Budd, and M.E. Christy. “Neutrino Quasielastic Scattering on Nuclear Targets:
-Parametrizing Transverse Enhancement (Meson Exchange Currents)”. Eur.Phys.J. C71
-(2011), p. 1726.
+Parametrizing Transverse Enhancement (Meson Exchange Currents)”. Eur.Phys.J. C71 (2011), p. 1726.
 
 [9] Jan T. Sobczyk. “Modeling nuclear effects in neutrino interactions in 1-GeV region” . arXiv:
-nucl-th/0307047 [nucl-th] (2003).
+nucl-th/0307047 (2003).
 
 [10] J. Nieves, I. Ruiz Simo, and M. J. Vicente Vacas. “Inclusive charged-current neutrino-nucleus
 reactions”. Phys. Rev. C. 83 (4 2011), p. 045501.
@@ -251,8 +250,7 @@ A484 (1988), p. 557.
 (1984).
 
 [15] Wim Cosyn. “Exploring the limits of a hadronic picture of nuclei through pion and nucleon
-removal reactions”. PhD thesis. Ghent University, 2009. url: http : / / lib . ugent . be /
-fulltxt/RUG01/001/350/817/RUG01-001350817\_2010\_0001\_AC.pdf.
+removal reactions”. PhD thesis. Ghent University, 2009. url: http://lib.ugent.be/fulltxt/RUG01/001/350/817/RUG01-001350817/_2010/_0001/_AC.pdf1
 
 [16] A. Rubbia G. Battistoni A. Ferrari and P.R. Sala. The FLUKA nuclear cascade model applied
 to neutrino interactions. talk given at NuInt02. 2002.
