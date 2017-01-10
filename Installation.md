@@ -1,7 +1,28 @@
+1. [Getting NuWro](#getting-nuwro)
 1. [Dependencies](#dependencies)
 1. [Building ROOT with PYTHIA6 support](#building-root-with-pythia6-support)
 1. [Building NuWro](#building-nuwro)
 1. [Troubleshooting](#troubleshooting)
+
+# Getting NuWro
+
+To get the most up to date version of NuWro use:
+
+```
+git clone https://github.com/NuWro/nuwro.git
+```
+
+To get one of the stable releases use:
+
+```
+git clone -b [release tag] https://github.com/NuWro/nuwro.git
+```
+
+e.g.
+
+```
+git clone -b nuwro_17.01 https://github.com/NuWro/nuwro.git
+```
 
 # Dependencies
 
