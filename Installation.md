@@ -90,4 +90,4 @@ cd nuwro && make
 -D_GLIBCXX_USE_CXX11_ABI=0
 ```
 
-to *CFLAGS* in proper *[root]/config/Makefile.[system]* file.
+to *OPTFLAGS* in proper *[root]/config/Makefile.[system]* file.
