@@ -160,7 +160,7 @@ where `targetfile.txt` is the name of the file from `nuwro/data/target` director
 
 | Parameter name | Possible arguments | Default value | Description |
 |:--------------:|:------------------:|:-------------:|:-----------:|
-| delta_FF_set | 1-7 | 1 | Delta production form factors:<br>1 - dipole form<br>2 - Paschos and Lalakulich, 2.12 MA = 1.05GeV BNL fit (Ref. [5])<br>3 - Paschos and Lalakulich, 2.12 MA = 0.84GeV ANL fit (Ref. [5])<br>4 - Paschos and Lalakulich, page 4, bottom right (Ref. [5])<br>5 - Paschos and Lalakulich, page 5, top left (Ref. [5])<br>6 - Eq. 13 from Ref. [6]<br>7 - based on chiral quark model from Ref. [7] |
+| delta_FF_set | 1-7 | 1 | Delta production form factors:<br>1 - dipole form [5]<br>2 - Paschos and Lalakulich, 2.12 MA = 1.05GeV BNL fit (Ref. [6])<br>3 - Paschos and Lalakulich, 2.12 MA = 0.84GeV ANL fit (Ref. [6])<br>4 - Paschos and Lalakulich, page 4, bottom right (Ref. [6])<br>5 - Paschos and Lalakulich, page 5, top left (Ref. [6])<br>6 - Eq. 13 from Ref. [7]<br>7 - based on chiral quark model from Ref. [8] |
 | pion_axial_mass<br>*(for delta_FF_set 1)* | positive number | 0.94 | The axial mass value used in dipole parametrization of the resonance pion production form factor |
 | pion_C5A<br>*(for delta_FF_set 1)* | positive number | 1.19 | The C5A value used in dipole parametrization of the resonance pion production form factor |
 | spp_precision | positive number | 500 | Controls the precision in RESDIS boundary region; should not be changed |
@@ -172,7 +172,7 @@ where `targetfile.txt` is the name of the file from `nuwro/data/target` director
 
 | Parameter name | Possible arguments | Default value | Description |
 |:--------------:|:------------------:|:-------------:|:-----------:|
-| mec_kind | 1-4 | 1 | Two-body current models:<br>1 - Transverse Enhancement model (Ref. [8])<br>2 - based on Marteau model (Ref. [9, 11])<br>3 - Nieves et al. model (Ref. [10]) |
+| mec_kind | 1-4 | 1 | Two-body current models:<br>1 - Transverse Enhancement model (Ref. [9])<br>2 - based on Marteau model (Ref. [10, 12])<br>3 - Nieves et al. model (Ref. [11]) |
 | mec_ratio_pp | [0,1] | 0.6 | The fraction of mixed initial nucleon pairs for charge current interaction. For neutral current the fraction is calculated as 1/(2*mec ratio pp + 1) |
 
 ## Final state interactions
@@ -184,7 +184,7 @@ where `targetfile.txt` is the name of the file from `nuwro/data/target` director
 | kaskada_redo | 0, 1 | 0 | If on, given output file (*eventsout.root* by default) is loaded, the primary vertex is copied and only final state interactions are simulated. New output file with *.fsi.root* suffix is created |
 | kaskada_writeall | 0, 1 | 0 | If on, all particles created during final state interactions are saved in *all* vector |
 | step | positive number | 0.2 | Length of max step in the cascade in fm |
-| xsec | 0, 1 | 1 | Cross section models for pion-nucleon interactions:<br> 0 - based on Ref. [12]<br>1 - based on Ref. [13] |
+| xsec | 0, 1 | 1 | Cross section models for pion-nucleon interactions:<br> 0 - based on Ref. [13]<br>1 - based on Ref. [14] |
 | pauli_blocking | 0, 1 | 1 | Turn on/off Pauli blocking |
 | formation_length<br>*(for formation_zone const)* | positive number | 1 | Formation length in fm |
 | tau | positive number | 8 | The parameter control the formation length for *ranft* and *rl* models |
@@ -194,12 +194,12 @@ where `targetfile.txt` is the name of the file from `nuwro/data/target` director
 ## Formation zone models:
 
 * *nofz*: formation zone is off
-* *skat8*: SKAT parametrization (Ref. [14])
-* *cosyn*: parametrization based on Color Transparency measurements (Ref. [15])
-* *cohl*: coherence length (Ref. [16])
-* *ranft*: parametrization based on hadron-hadron and hadron-nucleus collision (Ref. [17])
+* *skat8*: SKAT parametrization (Ref. [15])
+* *cosyn*: parametrization based on Color Transparency measurements (Ref. [16])
+* *cohl*: coherence length (Ref. [17])
+* *ranft*: parametrization based on hadron-hadron and hadron-nucleus collision (Ref. [18])
 * *rl*: as *ranft* but with fixed transverse momentum equal zero
-* *delta*: for resonance pion production; based on ∆ lifetime (Ref. [18])
+* *delta*: for resonance pion production; based on ∆ lifetime (Ref. [19])
 * *const*: constant value (defined by *formation_length*)
 * *fz* (default): *cohl* for quasi-elastic scattering, *delta* for resonance pion production, *ranft* for deep
 inelastic scattering and *nofz* for meson exchange current
@@ -219,45 +219,47 @@ C65 (2002), p. 051001.
 [4] Krzysztof M. Graczyk, Piotr Plonski, and Robert Sulej. “Neural Network Parameterizations
 of Electromagnetic Nucleon Form Factors”. JHEP. 1009 (2010), p. 053.
 
-[5] Olga Lalakulich and Emmanuel A. Paschos. “Resonance production by neutrinos. I. J = 3/2
+[5] K.M. Graczyk, D. Kielczewska, P. Przewlocki, and J.T. Sobczyk. "C(5)**A axial form factor from bubble chamber experiments". Phys.Rev. D80 (2009) 093001
+
+[6] Olga Lalakulich and Emmanuel A. Paschos. “Resonance production by neutrinos. I. J = 3/2
 resonances”. Phys.Rev. D71 (2005), p. 074003.
 
-[6] L. Alvarez-Ruso, S. K. Singh, and M. J. Vicente Vacas. “Charged current weak electroproduction
+[7] L. Alvarez-Ruso, S. K. Singh, and M. J. Vicente Vacas. “Charged current weak electroproduction
 of the ∆ resonance”. Phys. Rev. C. 57 (5 1998), pp. 2693–2699.
 
-[7] D. Barquilla-Cano, A.J. Buchmann, and E. Hernandez. “Axial N-¿Delta(1232) and N-¿N*(1440)
+[8] D. Barquilla-Cano, A.J. Buchmann, and E. Hernandez. “Axial N-¿Delta(1232) and N-¿N*(1440)
 transition form factors”. Phys.Rev. C75 (2007), p. 065203.
 
-[8] A. Bodek, H.S. Budd, and M.E. Christy. “Neutrino Quasielastic Scattering on Nuclear Targets:
+[9] A. Bodek, H.S. Budd, and M.E. Christy. “Neutrino Quasielastic Scattering on Nuclear Targets:
 Parametrizing Transverse Enhancement (Meson Exchange Currents)”. Eur.Phys.J. C71 (2011), p. 1726.
 
-[9] Jan T. Sobczyk. “Modeling nuclear effects in neutrino interactions in 1-GeV region” . arXiv:
+[10] Jan T. Sobczyk. “Modeling nuclear effects in neutrino interactions in 1-GeV region” . arXiv:
 nucl-th/0307047 (2003).
 
-[10] J. Nieves, I. Ruiz Simo, and M. J. Vicente Vacas. “Inclusive charged-current neutrino-nucleus
+[11] J. Nieves, I. Ruiz Simo, and M. J. Vicente Vacas. “Inclusive charged-current neutrino-nucleus
 reactions”. Phys. Rev. C. 83 (4 2011), p. 045501.
 
-[11] M. Martini et al. “Unified approach for nucleon knock-out and coherent and incoherent pion
+[12] M. Martini et al. “Unified approach for nucleon knock-out and coherent and incoherent pion
 production in neutrino interactions with nuclei”. Phys. Rev. C. 80 (6 2009), p. 065501.
 
-[12] N. Metropolis et al. “Monte Carlo Calculations on Intranuclear Cascades. I. Low-Energy
+[13] N. Metropolis et al. “Monte Carlo Calculations on Intranuclear Cascades. I. Low-Energy
 Studies”. Phys.Rev. 110 (1958), pp. 185–203.
 
-[13] L.L. Salcedo et al. “Computer simulation of inclusive pion nuclear reactions”. Nucl.Phys.
+[14] L.L. Salcedo et al. “Computer simulation of inclusive pion nuclear reactions”. Nucl.Phys.
 A484 (1988), p. 557.
 
-[14] D.S. Baranov et al. “An estimate for the formation length of hadrons in neutrino interactions”
+[15] D.S. Baranov et al. “An estimate for the formation length of hadrons in neutrino interactions”
 (1984).
 
-[15] Wim Cosyn. “Exploring the limits of a hadronic picture of nuclei through pion and nucleon
+[16] Wim Cosyn. “Exploring the limits of a hadronic picture of nuclei through pion and nucleon
 removal reactions”. PhD thesis. Ghent University, 2009. url: http://lib.ugent.be/fulltxt/RUG01/001/350/817/RUG01-001350817/_2010/_0001/_AC.pdf1
 
-[16] A. Rubbia G. Battistoni A. Ferrari and P.R. Sala. The FLUKA nuclear cascade model applied
+[17] A. Rubbia G. Battistoni A. Ferrari and P.R. Sala. The FLUKA nuclear cascade model applied
 to neutrino interactions. talk given at NuInt02. 2002.
 
-[17] J. Ranft. “Hadron production in hadron-nucleus and nucleus-nucleus collisions in a dual
+[18] J. Ranft. “Hadron production in hadron-nucleus and nucleus-nucleus collisions in a dual
 parton model modified by a formation zone intranuclear cascade”. Zeitschrift f¨ur Physik C
 Particles and Fields. 43.3 (1989), pp. 439–446.
 
-[18] Tomasz Golan, Cezary Juszczak, and Jan T. Sobczyk. “Final State Interactions Effects in
+[19] Tomasz Golan, Cezary Juszczak, and Jan T. Sobczyk. “Final State Interactions Effects in
 Neutrino-Nucleus Interactions”. Phys.Rev. C86 (2012), p. 015505.
