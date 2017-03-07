@@ -24,6 +24,13 @@ e.g.
 git clone -b nuwro_17.01 https://github.com/NuWro/nuwro.git
 ```
 
+**Note:** `git clone -b [release tag]` will not work for git older than 1.7.10 (but it is from May 2012 so you may consider update your system). To get specific release you can use `git checkout tags/[release tag]`, e.g.
+
+```
+git clone https://github.com/NuWro/nuwro.git
+git checkout tags/nuwro_17.01
+```
+
 # Dependencies
 
 * [ROOT](https://root.cern.ch/)
